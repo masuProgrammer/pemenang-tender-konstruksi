@@ -1,0 +1,2019 @@
+{
+  "tahun": 2025,
+  "jenis": "tender",
+  "filter": "Tender Sudah Selesai",
+  "count": 67,
+  "data": [
+    {
+      "kode": "10094164000",
+      "nama_paket": "Belanja Modal Bangunan Gedung Kantor/Pemeliharaan/Rehabilitasi Gedung Kantor dan Bangunan Lainnya",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "1,7 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "SEKRETARIAT DEWAN PERWAKILAN RAKYAT DAERAH PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 1.785.715.000,00",
+        "hps_detail": "Rp. 1.727.257.500,00",
+        "pemenang": [
+          {
+            "nama": "CV Sentosa Karya Lestari",
+            "alamat": "Jl. Putri Candramidi, Gg. Sentosa No. 31 B - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "10*0**0****78**4",
+            "harga_penawaran": "Rp. 1.456.888.000,00",
+            "harga_terkoreksi": "Rp. 1.456.888.000,00",
+            "harga_negosiasi": "Rp. 1.452.287.050,02"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10092552000",
+      "nama_paket": "REKONSTRUKSI JALAN NGABANG - SERIMBU",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "5 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 5.000.000.000,00",
+        "hps_detail": "Rp. 4.999.882.000,00",
+        "pemenang": [
+          {
+            "nama": "fortunatanjaya",
+            "alamat": "Dsn. Maniamas Gg. Rambutan No. 16 Kec. Ngabang - Landak (Kab.) - Kalimantan Barat",
+            "npwp": "09*2**8****05**0",
+            "harga_penawaran": "Rp. 4.960.000.000,00",
+            "harga_terkoreksi": "Rp. 4.960.000.000,00",
+            "harga_negosiasi": "Rp. 4.960.000.000,02"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10092534000",
+      "nama_paket": "REKONSTRUKSI JALAN SIMPANG PINTAS &ndash; SAYAN",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "5 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 5.000.000.000,00",
+        "hps_detail": "Rp. 4.999.757.000,00",
+        "pemenang": [
+          {
+            "nama": "CV. SUBUR MAKMUR BERKARYA",
+            "alamat": "Jl. Parit H Husein II No.88C RT.002 Kel. Bangka Belitung Darat. Kec. Pontianak Tenggara. Kalimantan Barat - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "00*6**6****07**0",
+            "harga_penawaran": "Rp. 4.973.988.000,00",
+            "harga_terkoreksi": "Rp. 4.973.988.000,00",
+            "harga_negosiasi": "Rp. 4.970.880.000,02"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10092519000",
+      "nama_paket": "REKONSTRUKSI JALAN RAWAK - NANGA TAMAN",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "5 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 5.000.000.000,00",
+        "hps_detail": "Rp. 4.999.884.000,00",
+        "pemenang": [
+          {
+            "nama": "CV. SARANA INDO PUTRA",
+            "alamat": "Dusun Nanga Mahap Rt.05/Rw.03 Nanga Mahap - Sekadau (Kab.) - Kalimantan Barat",
+            "npwp": "00*6**2****05**0",
+            "harga_penawaran": "Rp. 4.946.837.197,21",
+            "harga_terkoreksi": "Rp. 4.946.837.197,21",
+            "harga_negosiasi": "Rp. 4.942.952.197,21"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10079833000",
+      "nama_paket": "PENGGANTIAN/PEMBANGUNAN JEMBATAN RUAS JALAN BATAS KOTA PONTIANAK - SUNGAI KAKAP",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "9 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 20.000.000.000,00",
+        "hps_detail": "Rp. 8.992.241.000,00",
+        "pemenang": [
+          {
+            "nama": "PT. Cahaya Sriwijaya Abadi",
+            "alamat": "Jl. Kancil Putih 6 Komplek Griya Siguntang 2 Blok.B No.2 RT 046 RW 010 Kelurahan Demang Lebar Daun Kecamatan Ilir Barat I - Palembang (Kota) - Sumatera Selatan",
+            "npwp": "07*5**9****01**0",
+            "harga_penawaran": "Rp. 8.862.624.092,80",
+            "harga_terkoreksi": "Rp. 8.862.624.092,80",
+            "harga_negosiasi": "Rp. 8.857.074.092,80"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10079835000",
+      "nama_paket": "REHABILITASI JEMBATAN RUAS JALAN SUKADANA - TELUK BATANG",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "5 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 5.000.000.000,00",
+        "hps_detail": "Rp. 4.999.791.000,00",
+        "pemenang": [
+          {
+            "nama": "CV. HASEA KARYA",
+            "alamat": "Jl. Abdul Muis No. 6, RT.04 RW.04, Pontianak - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "09*6**7****07**0",
+            "harga_penawaran": "Rp. 4.818.181.818,18",
+            "harga_terkoreksi": "Rp. 4.818.181.818,18",
+            "harga_negosiasi": "Rp. 4.818.181.818,18"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10079836000",
+      "nama_paket": "REHABILITASI JEMBATAN RUAS JALAN SUBAH &ndash; LEDO",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "2 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 2.000.000.000,00",
+        "hps_detail": "Rp. 1.999.692.000,00",
+        "pemenang": [
+          {
+            "nama": "CV. Elvira Sarana Konstruksi",
+            "alamat": "Jl. sei. Raya Dalam Komp. Sejahtera III Blok A-4 Pontianak - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "00*5**5****01**0",
+            "harga_penawaran": "Rp. 1.916.168.000,00",
+            "harga_terkoreksi": "Rp. 1.916.168.000,00",
+            "harga_negosiasi": "Rp. 1.915.058.000,01"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10085879000",
+      "nama_paket": "Normalisasi/ Restorasi Sungai / Saluran sungai kunyit,  Kab. Mempawah",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "1,6 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 1.646.017.400,00",
+        "hps_detail": "Rp. 1.646.017.000,00",
+        "pemenang": [
+          {
+            "nama": "CV. DWR UTAMA KALBAR",
+            "alamat": "JL. daeng manambon, RT.007 RW.003. kelurahan tengah, kecamatan mempawah hilir, kabupatebn mempawah - Mempawah (Kab.) - Kalimantan Barat",
+            "npwp": "09*4**7****04**0",
+            "harga_penawaran": "Rp. 1.486.358.839,15",
+            "harga_terkoreksi": "Rp. 1.486.358.839,15",
+            "harga_negosiasi": "Rp. 1.485.781.639,15"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10085881000",
+      "nama_paket": "Normalisasi/ Restorasi Sungai Kecamatan Mempawah Hulu Kabupaten Landak",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "975 Jt",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 4.185.000.000,00",
+        "hps_detail": "Rp. 975.025.119,04",
+        "pemenang": [
+          {
+            "nama": "CV. HASEA KARYA",
+            "alamat": "Jl. Abdul Muis No. 6, RT.04 RW.04, Pontianak - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "09*6**7****07**0",
+            "harga_penawaran": "Rp. 851.764.781,88",
+            "harga_terkoreksi": "Rp. 851.764.781,88",
+            "harga_negosiasi": "Rp. 851.764.781,88"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10085861000",
+      "nama_paket": "Normalisasi/ Restorasi Sungai KECAMATAN SUNGAI RAYA Kab. Bengkayang",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "2,3 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 2.285.000.000,00",
+        "hps_detail": "Rp. 2.285.000.000,00",
+        "pemenang": [
+          {
+            "nama": "CV. MITRA KARYA KALBAR",
+            "alamat": "Jl. Daeng Manambon, RT. 001 RW. 001, Kel. Tengah, Kec. Mempawah Hilir - Mempawah (Kab.) - Kalimantan Barat",
+            "npwp": "04*5**8****04**0",
+            "harga_penawaran": "Rp. 2.207.824.591,83",
+            "harga_terkoreksi": "Rp. 2.207.824.591,83",
+            "harga_negosiasi": "Rp. 2.206.714.591,82"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10085866000",
+      "nama_paket": "Normalisasi/ Restorasi Sungai Pawan Kecamatan Muara Pawan Kab. Ketapang <span class='badge  badge-warning'>Tender Ulang</span>",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "2,1 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 2.085.000.000,00",
+        "hps_detail": "Rp. 2.085.000.000,00",
+        "pemenang": [
+          {
+            "nama": "cv. reguna",
+            "alamat": "Jl. Suka Mulya Gg. Sukma No. 11 Rt.001 / Rw.036 Kel. Sungaijawi Kec. Pontianak Kota - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "00*7**5****01**0",
+            "harga_penawaran": "Rp. 1.813.236.939,51",
+            "harga_terkoreksi": "Rp. 1.813.236.939,51",
+            "harga_negosiasi": "Rp. 1.812.959.439,51"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10085869000",
+      "nama_paket": "Normalisasi/ Restorasi Sungai Kec. Singkawang Utara  Kota Singkawang <span class='badge  badge-warning'>Tender Ulang</span>",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "3,7 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 3.660.000.000,00",
+        "hps_detail": "Rp. 3.660.000.000,00",
+        "pemenang": [
+          {
+            "nama": "AERO USAHA BERSAMA",
+            "alamat": "JL. PROF M. YAMIN GG. MORODADI 1 NO. 13A PONTIANAK - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "06*5**1****01**0",
+            "harga_penawaran": "Rp. 3.363.092.767,93",
+            "harga_terkoreksi": "Rp. 3.363.092.767,93",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10085868000",
+      "nama_paket": "Normalisasi/ Restorasi Sungai Kec. Singkawang Timur  Kota Singkawang <span class='badge  badge-warning'>Tender Ulang</span>",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "1,4 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 1.423.982.600,00",
+        "hps_detail": "Rp. 1.423.000.000,00",
+        "pemenang": [
+          {
+            "nama": "CV. KIPRAH PERKASA",
+            "alamat": "JL. GST. M TAUFIK RT.019/RW.006, TERUSAN, MEMPAWAH HILIR KAB. MEMPAWAH - Mempawah (Kab.) - Kalimantan Barat",
+            "npwp": "10*0**0****14**9",
+            "harga_penawaran": "Rp. 1.371.764.340,19",
+            "harga_terkoreksi": "Rp. 1.371.764.340,19",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10085865000",
+      "nama_paket": "Normalisasi/ Restorasi Sungai Kec.Mempawah Timur Kab. Mempawah <span class='badge  badge-warning'>Tender Ulang</span>",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "1,7 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 1.685.000.000,00",
+        "hps_detail": "Rp. 1.685.000.000,00",
+        "pemenang": [
+          {
+            "nama": "CV. NUSANTARA SAKTI TEKNIK",
+            "alamat": "JL. PADAT KARYA DALAM KOMP. RESIDEN BORNEO KHATULISTIWA 4 NO. B.10 - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "06*5**2****07**0",
+            "harga_penawaran": "Rp. 1.476.972.297,05",
+            "harga_terkoreksi": "Rp. 1.476.972.297,05",
+            "harga_negosiasi": "Rp. 1.475.418.297,05"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10085864000",
+      "nama_paket": "Normalisasi/ Restorasi Sungai Tolak Kec. Matan Hilir Utara Kabupaten Ketapang <span class='badge  badge-warning'>Tender Ulang</span>",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "5,1 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 5.124.838.000,00",
+        "hps_detail": "Rp. 5.124.838.000,00",
+        "pemenang": [
+          {
+            "nama": "Tiara Waringin Manunggal",
+            "alamat": "Jl. Budi Utomo RT 005 RW 004 Desa Sungai Rengas Kec Sungai Kakap Kab. Kubu Raya - Kubu Raya (Kab.) - Kalimantan Barat",
+            "npwp": "00*4**2****01**0",
+            "harga_penawaran": "Rp. 4.825.895.743,07",
+            "harga_terkoreksi": "Rp. 4.825.895.743,07",
+            "harga_negosiasi": "Rp. 4.824.789.841,53"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10085852000",
+      "nama_paket": "Normalisasi/ Restorasi Sungai Kec. Sungai Pinyuh Kab. Mempawah",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "3,2 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 3.170.000.000,00",
+        "hps_detail": "Rp. 3.170.000.000,00",
+        "pemenang": [
+          {
+            "nama": "CV. BINA KARYA MANDIRI",
+            "alamat": "JL. DR WAHIDIN KOMP. BATARA INDAH 1 - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "00*0**3****01**0",
+            "harga_penawaran": "Rp. 2.911.853.690,47",
+            "harga_terkoreksi": "Rp. 2.911.853.690,47",
+            "harga_negosiasi": "Rp. 2.911.104.440,47"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10085855000",
+      "nama_paket": "Normalisasi/ Restorasi Sungai  Kec.Mempawah Hilir Kab. Mempawah",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "2,7 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 2.685.000.000,00",
+        "hps_detail": "Rp. 2.685.000.000,00",
+        "pemenang": [
+          {
+            "nama": "CV. MITRA KARYA KALBAR",
+            "alamat": "Jl. Daeng Manambon, RT. 001 RW. 001, Kel. Tengah, Kec. Mempawah Hilir - Mempawah (Kab.) - Kalimantan Barat",
+            "npwp": "04*5**8****04**0",
+            "harga_penawaran": "Rp. 2.592.723.154,87",
+            "harga_terkoreksi": "Rp. 2.592.723.154,87",
+            "harga_negosiasi": "Rp. 2.587.450.654,87"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10085850000",
+      "nama_paket": "Normalisasi/ Restorasi Sungai KECAMATAN TOHO Kab. Mempawah",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "1,7 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 1.685.000.000,00",
+        "hps_detail": "Rp. 1.685.000.000,00",
+        "pemenang": [
+          {
+            "nama": "CV. USAHA DUA SEKAWAN JAYA",
+            "alamat": "Jl. Danau Sentarum Komp. Bank Duta No.6B RT. 003/RW.028, Kel. Sungai Bangkong Kec. Pontianak Kota - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "00*2**4****04**0",
+            "harga_penawaran": "Rp. 1.477.596.801,85",
+            "harga_terkoreksi": "Rp. 1.477.596.801,85",
+            "harga_negosiasi": "Rp. 1.476.708.801,99"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10080835000",
+      "nama_paket": "PENINGKATAN JALAN NANGA TAMAN - NANGA MAHAP",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "15 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 15.000.000.000,00",
+        "hps_detail": "Rp. 14.999.709.000,00",
+        "pemenang": [
+          {
+            "nama": "CV. MEGAH JAYA BERSAMA",
+            "alamat": "Dsn. Gonis Butun Rt.03 / Rw.01 Gonis Tekam Kec. Sekadau Hilir Kab. Sekadau - Sekadau (Kab.) - Kalimantan Barat",
+            "npwp": "00*6**2****05**0",
+            "harga_penawaran": "Rp. 14.810.998.095,94",
+            "harga_terkoreksi": "Rp. 14.810.998.095,94",
+            "harga_negosiasi": "Rp. 14.810.998.095,96"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10080885000",
+      "nama_paket": "PENINGKATAN JALAN NAHAYA - SIMPANG AMBOYO SELATAN",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "5 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 5.000.000.000,00",
+        "hps_detail": "Rp. 4.999.752.000,00",
+        "pemenang": [
+          {
+            "nama": "CV. SURYA BINTANG",
+            "alamat": "Jl. Husin Hamzah Komp Griya Jawi Permai No. A6 Pontianak - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "00*9**5****01**0",
+            "harga_penawaran": "Rp. 4.599.599.000,00",
+            "harga_terkoreksi": "Rp. 4.599.599.000,00",
+            "harga_negosiasi": "Rp. 4.599.599.000,00"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10080886000",
+      "nama_paket": "PENGADAAN DAN PEMASANGAN JEMBATAN PANEL RUAS JALAN PROVINSI KALIMANTAN BARAT",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "16,6 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 16.608.200.250,00",
+        "hps_detail": "Rp. 16.599.121.000,00",
+        "pemenang": [
+          {
+            "nama": "PT. Adian Teknik Natama",
+            "alamat": "Jl. Tanjung Raya II Komp. Royal Mansion Blok A2 Kel. Saigon Kec. Pontianak Timur - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "07*0**1****01**0",
+            "harga_penawaran": "Rp. 16.396.900.000,00",
+            "harga_terkoreksi": "Rp. 16.396.900.000,00",
+            "harga_negosiasi": "Rp. 16.396.900.000,02"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10080659000",
+      "nama_paket": "*REHABILITASI JARINGAN IRIGASI RAWA DIR. PUNGGUR SELAT KERING",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "1,8 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Rp. 1.561.754.476,00",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 1.800.000.000,00",
+        "hps_detail": "Rp. 1.800.000.000,00",
+        "pemenang": [
+          {
+            "nama": "CV. LIMA JAYA BERSAMA",
+            "alamat": "JL. HUSEIN HAMZAH RT 003 RW 001 KEL PAL LIMA - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "09*7**4****01**0",
+            "harga_penawaran": "Rp. 1.561.754.476,27",
+            "harga_terkoreksi": "Rp. 1.561.754.476,27",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10080661000",
+      "nama_paket": "*Rehabilitasi Pintu Air Punggur Kapuas Kecamatan Sungai Kakap Kabupaten Kubu Raya",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "1,8 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Rp. 1.615.063.250,00",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 1.800.000.000,00",
+        "hps_detail": "Rp. 1.800.000.000,00",
+        "pemenang": [
+          {
+            "nama": "CV. NUSANTARA SAKTI TEKNIK",
+            "alamat": "JL. PADAT KARYA DALAM KOMP. RESIDEN BORNEO KHATULISTIWA 4 NO. B.10 - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "06*5**2****07**0",
+            "harga_penawaran": "Rp. 1.615.063.250,12",
+            "harga_terkoreksi": "Rp. 1.615.063.250,12",
+            "harga_negosiasi": "Rp. 1.615.063.250,22"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10077537000",
+      "nama_paket": "Belanja Modal Instalasi Pengolahan Limbah Radioaktif - Pekerjaan Tangki Limbah Gedung Kedokteran Nuklir",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "1,8 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Rp. 1.349.814.000,00",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "RUMAH SAKIT UMUM DAERAH DOKTER SOEDARSO",
+        "pagu": "Rp. 1.817.965.000,00",
+        "hps_detail": "Rp. 1.817.959.000,00",
+        "pemenang": [
+          {
+            "nama": "CV. BERKAH JASA KONSTRUKSI",
+            "alamat": "Jl. Karet Komp. Karet Permata Khatulistiwa No. C. 13, Kelurahan Sungai Beliung, Kec. Pontianak Barat - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "10*1**1****69**2",
+            "harga_penawaran": "Rp. 1.349.814.320,48",
+            "harga_terkoreksi": "Rp. 1.349.814.320,48",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10075930000",
+      "nama_paket": "Belanja Modal Bangunan Kesehatan - Gudang Farmasi - Pembangunan Gedung Negara Wilayah : Kota Pontianak",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "3,8 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Rp. 2.710.145.000,00",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "RUMAH SAKIT UMUM DAERAH DOKTER SOEDARSO",
+        "pagu": "Rp. 3.822.403.000,00",
+        "hps_detail": "Rp. 3.822.403.000,00",
+        "pemenang": [
+          {
+            "nama": "CV. PERMATA GEMILANG",
+            "alamat": "Dusun Setia Usaha, RT.004/RW.004 Desa Kubu, Kec. Kubu - Kubu Raya (Kab.) - Kalimantan Barat",
+            "npwp": "08*2**6****04**0",
+            "harga_penawaran": "Rp. 2.710.145.087,27",
+            "harga_terkoreksi": "Rp. 2.710.145.087,27",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10077534000",
+      "nama_paket": "Belanja Modal Bangunan Kesehatan - Tempat Pembuangan Sampah - Pembangunan Gedung Negara Wilayah : Kota Pontianak",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "515,3 Jt",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Rp. 386.188.000,00",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "RUMAH SAKIT UMUM DAERAH DOKTER SOEDARSO",
+        "pagu": "Rp. 515.275.800,00",
+        "hps_detail": "Rp. 515.275.800,00",
+        "pemenang": [
+          {
+            "nama": "dwiraya makmur , CV",
+            "alamat": "Jl. putri dara hitam gang tani IV no. 64 A - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "07*9**9****01**0",
+            "harga_penawaran": "Rp. 386.188.121,27",
+            "harga_terkoreksi": "Rp. 386.188.121,27",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10076491000",
+      "nama_paket": "Belanja Modal Bangunan Kesehatan - Bangunan Unit Layanan Ambulance - Pembangunan Gedung Negara Wilayah : Kota Pontianak",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "2,2 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Rp. 1.677.753.000,00",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "RUMAH SAKIT UMUM DAERAH DOKTER SOEDARSO",
+        "pagu": "Rp. 2.155.830.000,00",
+        "hps_detail": "Rp. 2.155.666.000,00",
+        "pemenang": [
+          {
+            "nama": "CV. AZQHA LAPAN SEMBILAN SEMBILAN",
+            "alamat": "JL. SELIUNG GG. PANCA KARSA KOMP GREEN GARDEN NO. 5 RT.001 RW.001 - Mempawah (Kab.) - Kalimantan Barat",
+            "npwp": "08*9**7****04**0",
+            "harga_penawaran": "Rp. 1.677.753.076,19",
+            "harga_terkoreksi": "Rp. 1.677.753.076,19",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10074959000",
+      "nama_paket": "Pembangunan Gedung Kantor Samsat Sambas Tahap 2",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "1,4 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 1.450.000.000,00",
+        "hps_detail": "Rp. 1.449.992.700,00",
+        "pemenang": [
+          {
+            "nama": "QINARU GRUP",
+            "alamat": "Jl tanjung batu harapan, gg family - Singkawang (Kota) - Kalimantan Barat",
+            "npwp": "06*4**4****02**0",
+            "harga_penawaran": "Rp. 998.999.999,00",
+            "harga_terkoreksi": "Rp. 998.999.999,00",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10075728000",
+      "nama_paket": "Pekerjaan Konstruksi Rehabilitasi Rumah Negara Kejaksaan Tinggi Kalimantan Barat",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "1,5 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Rp. 1.294.303.000,00",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "BADAN KESATUAN BANGSA DAN POLITIK PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 1.475.100.000,00",
+        "hps_detail": "Rp. 1.475.000.000,00",
+        "pemenang": [
+          {
+            "nama": "CV. Awan Tribuana Maju",
+            "alamat": "Jl. Tabrani Ahmad Gg. Serimedan No 11 - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "00*7**0****01**0",
+            "harga_penawaran": "Rp. 1.294.303.761,28",
+            "harga_terkoreksi": "Rp. 1.294.303.761,28",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10073357000",
+      "nama_paket": "Rehabilitasi Rumah Dinas pemprov Kalbar",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "840 Jt",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Rp. 671.999.000,00",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 840.000.000,00",
+        "hps_detail": "Rp. 839.999.000,00",
+        "pemenang": [
+          {
+            "nama": "CV. Satria Jaya",
+            "alamat": "Jlan Parit H Husin 2 Komplek Fajar Permai No A/11 Lantai 2 Pontianak - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "00*5**5****01**0",
+            "harga_penawaran": "Rp. 671.999.200,00",
+            "harga_terkoreksi": "Rp. 671.999.200,00",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10071561000",
+      "nama_paket": "Rehabilitasi Gedung Kantor Badan Penghubung Prov. Kalimantan Barat di Jakarta",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "1 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 1.025.000.000,00",
+        "hps_detail": "Rp. 1.024.902.000,00",
+        "pemenang": [
+          {
+            "nama": "CV. AZQHA LAPAN SEMBILAN SEMBILAN",
+            "alamat": "JL. SELIUNG GG. PANCA KARSA KOMP GREEN GARDEN NO. 5 RT.001 RW.001 - Mempawah (Kab.) - Kalimantan Barat",
+            "npwp": "08*9**7****04**0",
+            "harga_penawaran": "Rp. 993.381.090,91",
+            "harga_terkoreksi": "Rp. 993.381.090,91",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10070783000",
+      "nama_paket": "Rehabilitasi Keraton Tayan",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "840 Jt",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 840.000.000,00",
+        "hps_detail": "Rp. 839.976.000,00",
+        "pemenang": [
+          {
+            "nama": "Indah Jaya Konstruksi",
+            "alamat": "Jl. Bersama Komplek Ruko Citra Marta - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "09*0**2****01**0",
+            "harga_penawaran": "Rp. 612.755.144,38",
+            "harga_terkoreksi": "Rp. 612.755.144,38",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10070164000",
+      "nama_paket": "PENINGKATAN JALAN BENGKAYANG - BATAS KABUPATEN LANDAK/BENGKAYANG",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "10,3 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 10.350.000.000,00",
+        "hps_detail": "Rp. 10.349.888.000,00",
+        "pemenang": [
+          {
+            "nama": "CV INDOKONSTRUKSI PERKASA",
+            "alamat": "Jl.Adisucipto Km.11 Rt.006 / Rw.003 Desa Teluk Kapuas Kecamatan Sungai Raya Kab.Kubu Raya - Kubu Raya (Kab.) - Kalimantan Barat",
+            "npwp": "09*0**8****04**0",
+            "harga_penawaran": "Rp. 9.261.454.637,19",
+            "harga_terkoreksi": "Rp. 9.261.454.637,19",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10062436000",
+      "nama_paket": "PENINGKATAN JALAN TEBIDAH - BUNYAU &ndash; SERAWAI",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "15 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 15.000.000.000,00",
+        "hps_detail": "Rp. 14.999.833.000,00",
+        "pemenang": [
+          {
+            "nama": "CV. BANGUN CEMERLANG LESTARI",
+            "alamat": "JL. PROF. M. YAMIN GG. USAHA BARU NO.73 - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "05*4**9****07**0",
+            "harga_penawaran": "Rp. 13.336.676.977,21",
+            "harga_terkoreksi": "Rp. 13.336.676.977,21",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10062433000",
+      "nama_paket": "PENINGKATAN JALAN NANGA MAU &ndash; TEBIDAH",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "10,3 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_11": "1",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 10.350.000.000,00",
+        "hps_detail": "Rp. 10.349.830.000,00",
+        "pemenang": [
+          {
+            "nama": "CV. GANJIL RAJA",
+            "alamat": "Dusun Sanggau Kota Rt.003/002 Desa Lembang Kec. Sanggau Ledo - Bengkayang (Kab.) - Kalimantan Barat",
+            "npwp": "06*8**7****02**0",
+            "harga_penawaran": "Rp. 9.980.000.158,05",
+            "harga_terkoreksi": "Rp. 9.980.000.158,05",
+            "harga_negosiasi": "Rp. 9.980.000.158,05"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10066780000",
+      "nama_paket": "REHABILITASI JEMBATAN PROVINSI KALIMANTAN BARAT (TERSEBAR)",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "5 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 5.000.000.000,00",
+        "hps_detail": "Rp. 4.999.910.000,00",
+        "pemenang": [
+          {
+            "nama": "Matnor Konstruksi Supervisi Indonesia",
+            "alamat": "Jl.Tanjung Raya 1 Gg.Kelontan Dalam - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "00*5**6****07**0",
+            "harga_penawaran": "Rp. 4.949.718.283,27",
+            "harga_terkoreksi": "Rp. 4.949.718.283,27",
+            "harga_negosiasi": "Rp. 4.949.718.283,29"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10069515000",
+      "nama_paket": "PENINGKATAN JALAN SEKADAU - RAWAK",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "7 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 7.000.000.000,00",
+        "hps_detail": "Rp. 6.999.757.000,00",
+        "pemenang": [
+          {
+            "nama": "CV. BINA KONSTRUKSI",
+            "alamat": "Jalan Merdeka Timur RT/RW 003/001 Desa Mungguk Kec. Sekadau Hilir - Sekadau (Kab.) - Kalimantan Barat",
+            "npwp": "07*1**9****05**0",
+            "harga_penawaran": "Rp. 6.778.241.999,64",
+            "harga_terkoreksi": "Rp. 6.778.241.999,64",
+            "harga_negosiasi": "Rp. 6.778.241.999,64"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10069396000",
+      "nama_paket": "PEMELIHARAAN RUTIN JALAN PROVINSI KALIMANTAN BARAT WILAYAH III <span class='badge  badge-warning'>Tender Ulang</span>",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "4 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 4.000.000.000,00",
+        "hps_detail": "Rp. 3.999.997.000,00",
+        "pemenang": [
+          {
+            "nama": "CV.BATU PERDANA",
+            "alamat": "Jl. DIponegoro No. 32 Ketapang - Ketapang (Kab.) - Kalimantan Barat",
+            "npwp": "00*2**2****03**0",
+            "harga_penawaran": "Rp. 3.817.746.743,63",
+            "harga_terkoreksi": "Rp. 3.817.746.743,63",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10064261000",
+      "nama_paket": "Belanja Modal Bangunan Kesehatan-Belanja Modal Bangunan Bangsal Lansia Wanita <span class='badge  badge-warning'>Tender Ulang</span>",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "2,2 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Rp. 1.488.576.464,00",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "RUMAH SAKIT JIWA PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 2.180.000.000,00",
+        "hps_detail": "Rp. 2.179.996.490,00",
+        "pemenang": [
+          {
+            "nama": "DON BARZINI",
+            "alamat": "Jl.Murni No.22 D - Singkawang (Kota) - Kalimantan Barat",
+            "npwp": "10*0**0****14**1",
+            "harga_penawaran": "Rp. 1.488.576.464,62",
+            "harga_terkoreksi": "Rp. 1.488.576.464,62",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10064260000",
+      "nama_paket": "Belanja Modal Bangunan Kesehatan-Pengadaan Bangunan Gedung Layanan Anak Dengan Kebutuhan Khusus <span class='badge  badge-warning'>Tender Ulang</span>",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "3 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Rp. 2.067.803.493,00",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "RUMAH SAKIT JIWA PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 3.000.000.000,00",
+        "hps_detail": "Rp. 2.999.996.290,00",
+        "pemenang": [
+          {
+            "nama": "CV Renz Perdana",
+            "alamat": "nipah kuning dalam komplek apk 9 blok b no 3 - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "06*1**6****01**0",
+            "harga_penawaran": "Rp. 2.067.803.493,50",
+            "harga_terkoreksi": "Rp. 2.067.803.493,50",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10064257000",
+      "nama_paket": "Belanja Modal Bangunan Kesehatan-Belanja Modal Bangunan Bangsal NAPZA <span class='badge  badge-warning'>Tender Ulang</span>",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "2 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Rp. 1.460.075.075,00",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "RUMAH SAKIT JIWA PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 2.000.000.000,00",
+        "hps_detail": "Rp. 1.999.998.411,00",
+        "pemenang": [
+          {
+            "nama": "CV. KENCANA BESATU MAJU",
+            "alamat": "KOMP. MS KECANA BLOK I - Kubu Raya (Kab.) - Kalimantan Barat",
+            "npwp": "10*0**0****28**2",
+            "harga_penawaran": "Rp. 1.460.075.075,00",
+            "harga_terkoreksi": "Rp. 1.460.075.075,00",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10062439000",
+      "nama_paket": "PEMELIHARAAN RUTIN JALAN PROVINSI KALIMANTAN BARAT WILAYAH I",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "5 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 5.000.000.000,00",
+        "hps_detail": "Rp. 4.999.989.000,00",
+        "pemenang": [
+          {
+            "nama": "DUTADWIKENCANA",
+            "alamat": "JL PERDAMAIAN KOMPLEK DAMAI SEJAHTERA BLOK D 28 - Kubu Raya (Kab.) - Kalimantan Barat",
+            "npwp": "04*2**6****04**0",
+            "harga_penawaran": "Rp. 4.898.000.000,00",
+            "harga_terkoreksi": "Rp. 4.898.000.000,00",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10062441000",
+      "nama_paket": "PEMELIHARAAN RUTIN JALAN PROVINSI KALIMANTAN BARAT WILAYAH II",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "7 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 7.000.000.000,00",
+        "hps_detail": "Rp. 6.999.988.000,00",
+        "pemenang": [
+          {
+            "nama": "cv. global semesta karya",
+            "alamat": "globalsemestakarya@gmail.com - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "02*2**5****07**0",
+            "harga_penawaran": "Rp. 6.898.012.171,98",
+            "harga_terkoreksi": "Rp. 6.898.012.171,98",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10062424000",
+      "nama_paket": "PENINGKATAN JALAN KEMBAYAN - BALAI SEBUT",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "10,3 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 10.300.000.000,00",
+        "hps_detail": "Rp. 10.299.837.000,00",
+        "pemenang": [
+          {
+            "nama": "RUSTAM ALFAZZA KONSTRUKSI",
+            "alamat": "JL PEMDA KOMP STAR BORNEO RESIDENCE 3 JALUR ARWANA 1 BLOK N NO 4 - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "04*9**9****07**0",
+            "harga_penawaran": "Rp. 9.207.209.242,11",
+            "harga_terkoreksi": "Rp. 9.207.209.242,11",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10062421000",
+      "nama_paket": "PENINGKATAN JALAN BODOK - MELIAU",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "17 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 17.000.000.000,00",
+        "hps_detail": "Rp. 16.999.730.000,00",
+        "pemenang": [
+          {
+            "nama": "PT.ANEKA SARANA",
+            "alamat": "Jalan Mawar No.45 Sanggau - Sanggau (Kab.) - Kalimantan Barat",
+            "npwp": "00*4**5****05**0",
+            "harga_penawaran": "Rp. 16.660.340.228,41",
+            "harga_terkoreksi": "Rp. 16.660.340.228,41",
+            "harga_negosiasi": "Rp. 16.660.340.228,40"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10062423000",
+      "nama_paket": "PENINGKATAN JALAN SIDAS - SIMPANG TIGA",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "16 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 16.000.000.000,00",
+        "hps_detail": "Rp. 15.999.950.000,00",
+        "pemenang": [
+          {
+            "nama": "PT. BORNEO INDAH SEJATI",
+            "alamat": "Jl. Parit Haji Husin 2, Komp. Bali Mas 3, Kel. Bangka Belitung Darat, Kec. Pontianak Tenggara - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "00*4**5****04**0",
+            "harga_penawaran": "Rp. 15.187.531.413,09",
+            "harga_terkoreksi": "Rp. 15.187.531.413,09",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10062420000",
+      "nama_paket": "PENINGKATAN JALAN BATAS KOTA SAMBAS &ndash; SUBAH",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "26 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 26.000.000.000,00",
+        "hps_detail": "Rp. 25.999.710.000,00",
+        "pemenang": [
+          {
+            "nama": "PT. ANUGRAH BAYUARYA PERKASA",
+            "alamat": "Jl. P. H. Husin II Komp. Paris Royal Residence C 9 Kota Pontianak - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "00*5**4****01**0",
+            "harga_penawaran": "Rp. 22.872.121.063,35",
+            "harga_terkoreksi": "Rp. 22.872.121.063,35",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10039205000",
+      "nama_paket": "Pembangunan Turap/Bronjong Dinding Penahan Tanah (DPT) (DAU) SMAN 2 Siding",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "2 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PENDIDIKAN DAN KEBUDAYAAN PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 2.000.000.000,00",
+        "hps_detail": "Rp. 1.999.815.141,00",
+        "pemenang": [
+          {
+            "nama": "CV. SAHWA",
+            "alamat": "Jl. Gunung sari no 77 - Singkawang (Kota) - Kalimantan Barat",
+            "npwp": "00*3**3****02**0",
+            "harga_penawaran": "Rp. 1.399.715.029,32",
+            "harga_terkoreksi": "Rp. 1.399.715.029,32",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10039202000",
+      "nama_paket": "Revitalisasi Bangunan Sekolah (DAU) SMAN 13 Pontianak (Tahap II)",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "2,3 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PENDIDIKAN DAN KEBUDAYAAN PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 2.340.000.000,00",
+        "hps_detail": "Rp. 2.340.000.000,00",
+        "pemenang": [
+          {
+            "nama": "CV. RESTU PRIMA UTAMA",
+            "alamat": "Jalan Surya No. 33 Pontianak - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "00*3**7****01**0",
+            "harga_penawaran": "Rp. 1.825.000.000,00",
+            "harga_terkoreksi": "Rp. 1.825.000.000,00",
+            "harga_negosiasi": "Rp. 1.822.957.942,16"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10032993000",
+      "nama_paket": "Pembangunan (DAU) SLBN 25 Sintang (Lanjutan) (Konsolidasi)",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "1,6 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "1",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PENDIDIKAN DAN KEBUDAYAAN PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 1.565.691.000,00",
+        "hps_detail": "Rp. 1.564.866.900,00",
+        "pemenang": [
+          {
+            "nama": "CV. Meraya Berjaya Sejahtera",
+            "alamat": "JL. TANJUNG HARAPAN KOMP. ALHUDA PERMAI NO. 5 RT. 007 RW. 005, BANJAR SERASAN, PONTIANAK TIMUR, KOTA PONTIANAK, KALIMANTAN BARAT - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "10*0**0****31**7",
+            "harga_penawaran": "Rp. 1.141.337.119,81",
+            "harga_terkoreksi": "Rp. 1.141.337.119,81",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10057925000",
+      "nama_paket": "PENINGKATAN JALAN SUKADANA - TELUK BATANG <span class='badge  badge-warning'>Tender Ulang</span>",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "26 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 26.000.000.000,00",
+        "hps_detail": "Rp. 25.999.811.000,00",
+        "pemenang": [
+          {
+            "nama": "ADHI MULYA PERKASA",
+            "alamat": "Jl. Parit H. Husin 2 Komp. Alex Griya Palm No. B.6 - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "08*1**5****01**0",
+            "harga_penawaran": "Rp. 25.277.277.277,00",
+            "harga_terkoreksi": "Rp. 25.277.277.277,00",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10052235000",
+      "nama_paket": "Rehabilitasi Gedung BPBD Provinsi Kalimantan Barat",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "3,9 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Rp. 2.862.477.000,00",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 3.852.609.500,00",
+        "hps_detail": "Rp. 3.852.601.000,00",
+        "pemenang": [
+          {
+            "nama": "Indah Jaya Konstruksi",
+            "alamat": "Jl. Bersama Komplek Ruko Citra Marta - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "09*0**2****01**0",
+            "harga_penawaran": "Rp. 2.862.477.464,14",
+            "harga_terkoreksi": "Rp. 2.862.477.464,14",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10052268000",
+      "nama_paket": "PENINGKATAN JALAN SIMPANG MEDANG - NANGA MAU",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "30 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 30.000.000.000,00",
+        "hps_detail": "Rp. 29.999.500.200,00",
+        "pemenang": [
+          {
+            "nama": "JEMBATAN MAS",
+            "alamat": "JL. MELATI NO.9 PUTUSSIBAU - Kapuas Hulu (Kab.) - Kalimantan Barat",
+            "npwp": "00*4**3****06**0",
+            "harga_penawaran": "Rp. 29.750.000.275,50",
+            "harga_terkoreksi": "Rp. 29.750.000.275,50",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10052430000",
+      "nama_paket": "PENINGKATAN JALAN SAYAN - KOTA BARU",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "37 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 37.000.000.000,00",
+        "hps_detail": "Rp. 36.999.676.000,00",
+        "pemenang": [
+          {
+            "nama": "PT. RAIHANINDO PUTRA KHATULISTIWA",
+            "alamat": "Jl. Reformasi Gg. Teknik Kel. Bansir Darat Kec. Pontianak Tenggara - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "09*7**7****07**0",
+            "harga_penawaran": "Rp. 35.755.800.000,00",
+            "harga_terkoreksi": "Rp. 35.755.800.000,00",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10052402000",
+      "nama_paket": "PENINGKATAN JALAN KOTA BARU - NANGA SOKAN",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "10,3 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 10.350.000.000,00",
+        "hps_detail": "Rp. 10.349.878.000,00",
+        "pemenang": [
+          {
+            "nama": "Dharma Putra Tunggal",
+            "alamat": "Jalan Berkat Usaha Komplek Erminta Residance No. B1 - Kubu Raya (Kab.) - Kalimantan Barat",
+            "npwp": "09*9**7****04**0",
+            "harga_penawaran": "Rp. 10.035.060.533,97",
+            "harga_terkoreksi": "Rp. 10.035.060.533,97",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10052418000",
+      "nama_paket": "PENINGKATAN JALAN PESAGUAN &ndash; KENDAWANGAN",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "26 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 26.000.000.000,00",
+        "hps_detail": "Rp. 25.999.641.000,00",
+        "pemenang": [
+          {
+            "nama": "PT. LONADA SINAR HIKMAT",
+            "alamat": "Jl Komyos Sudarso Gg Delima 3 No.1 - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "00*5**1****01**0",
+            "harga_penawaran": "Rp. 25.160.058.039,83",
+            "harga_terkoreksi": "Rp. 25.160.058.039,83",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10052415000",
+      "nama_paket": "PENINGKATAN JALAN KETAPANG &ndash; PESAGUAN",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "16 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 16.000.000.000,00",
+        "hps_detail": "Rp. 15.999.897.000,00",
+        "pemenang": [
+          {
+            "nama": "PT. MENARABAJA SARANASAKTI",
+            "alamat": "Jl. Dr. Wahidin Sudirohusodo Komp. Sepakat Damai Blok I No. 9 Pontianak - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "00*9**0****01**0",
+            "harga_penawaran": "Rp. 14.999.999.999,00",
+            "harga_terkoreksi": "Rp. 14.999.999.999,00",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10049040000",
+      "nama_paket": "Belanja Modal Bangunan Kesehatan - Pembangunan Gedung Kelas Rawat Inap Standar (KRIS) - Pembangunan Gedung Negara Wilayah : Kota Pontianak",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "32,4 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Rp. 31.425.888.000,00",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "RUMAH SAKIT UMUM DAERAH DOKTER SOEDARSO",
+        "pagu": "Rp. 32.451.362.000,00",
+        "hps_detail": "Rp. 32.445.250.000,00",
+        "pemenang": [
+          {
+            "nama": "PT. NANDO GARDA PUTRA",
+            "alamat": "Jl. Nurul Huda II Gg. Mandiri Utama Ds Parit Baru Kec. Sungai Raya - Kubu Raya (Kab.) - Kalimantan Barat",
+            "npwp": "08*7**0****04**0",
+            "harga_penawaran": "Rp. 31.425.888.000,00",
+            "harga_terkoreksi": "Rp. 31.425.888.000,00",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10045023000",
+      "nama_paket": "Belanja Modal Bangunan Kesehatan - Renovasi Gedung Unit Stroke - Renovasi Gedung Negara Wilayah : Kota Pontianak (DAK)",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "2,3 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Rp. 1.747.902.900,00",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "RUMAH SAKIT UMUM DAERAH DOKTER SOEDARSO",
+        "pagu": "Rp. 2.303.891.000,00",
+        "hps_detail": "Rp. 2.303.891.000,00",
+        "pemenang": [
+          {
+            "nama": "dwiraya makmur , CV",
+            "alamat": "Jl. putri dara hitam gang tani IV no. 64 A - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "07*9**9****01**0",
+            "harga_penawaran": "Rp. 1.747.902.909,77",
+            "harga_terkoreksi": "Rp. 1.747.902.909,77",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10043002000",
+      "nama_paket": "Penataan Halaman Keraton Sekadau",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "574,7 Jt",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 575.000.000,00",
+        "hps_detail": "Rp. 574.737.000,00",
+        "pemenang": [
+          {
+            "nama": "PT. NYMA KALIMANTAN LANSEKAP",
+            "alamat": "Jl. Puskesmas Komplek Batara Indah I Blok M No. 35 - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "09*2**9****01**0",
+            "harga_penawaran": "Rp. 554.048.897,29",
+            "harga_terkoreksi": "Rp. 554.048.897,29",
+            "harga_negosiasi": "Rp. 553.900.629,80"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10039761000",
+      "nama_paket": "PENINGKATAN JALAN TUMBANG TITI TANJUNG",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "16 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 16.000.000.000,00",
+        "hps_detail": "Rp. 15.999.886.000,00",
+        "pemenang": [
+          {
+            "nama": "PT.HENDRA PUTRA MANDIRI",
+            "alamat": "Jalan Perdamaian Komp.Alam Damai I Blok B.No 6 Pal IX Sungai Kakap Kab.Kubu Raya - Kubu Raya (Kab.) - Kalimantan Barat",
+            "npwp": "00*9**4****01**0",
+            "harga_penawaran": "Rp. 15.193.135.705,95",
+            "harga_terkoreksi": "Rp. 15.193.135.705,95",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10039784000",
+      "nama_paket": "PENINGKATAN JALAN TANJUNG &ndash; MARAU (DBH SAWIT)",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "21,8 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 21.843.942.000,00",
+        "hps_detail": "Rp. 21.836.268.000,00",
+        "pemenang": [
+          {
+            "nama": "PT.HENDRA PUTRA MANDIRI",
+            "alamat": "Jalan Perdamaian Komp.Alam Damai I Blok B.No 6 Pal IX Sungai Kakap Kab.Kubu Raya - Kubu Raya (Kab.) - Kalimantan Barat",
+            "npwp": "00*9**4****01**0",
+            "harga_penawaran": "Rp. 20.938.976.558,17",
+            "harga_terkoreksi": "Rp. 20.938.976.558,17",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10039787000",
+      "nama_paket": "PENINGKATAN JALAN MARAU &ndash; AIR UPAS",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "26 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 26.000.000.000,00",
+        "hps_detail": "Rp. 25.999.834.000,00",
+        "pemenang": [
+          {
+            "nama": "PT. NAIRUZ SYIFA MUMTAZA",
+            "alamat": "JL. Putri Candramidi Gg. Sanjaya Pontianak - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "07*0**8****01**0",
+            "harga_penawaran": "Rp. 25.125.994.075,89",
+            "harga_terkoreksi": "Rp. 25.125.994.075,89",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10039759000",
+      "nama_paket": "PENGGANTIAN/PEMBANGUNAN JEMBATAN RUAS JALAN SEJIRAM - SEMITAU",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "22 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS PEKERJAAN UMUM DAN PENATAAN RUANG PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 22.000.000.000,00",
+        "hps_detail": "Rp. 21.999.679.000,00",
+        "pemenang": [
+          {
+            "nama": "Master Basis Century",
+            "alamat": "Jalan Kom Yos Sudarso Putussibau - Kapuas Hulu (Kab.) - Kalimantan Barat",
+            "npwp": "00*9**6****06**0",
+            "harga_penawaran": "Rp. 21.600.000.000,00",
+            "harga_terkoreksi": "Rp. 21.600.000.000,00",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10031231000",
+      "nama_paket": "Belanja Modal Bangunan Kesehatan Rehabilitasi Gedung Bangunan Rumah Sakit Gedung Bangsal Rawat Inap Walet",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "2,3 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Rp. 1.738.453.061,67",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "RUMAH SAKIT JIWA PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 2.340.100.000,00",
+        "hps_detail": "Rp. 2.340.100.000,00",
+        "pemenang": [
+          {
+            "nama": "CV. PERMATA SEJAHTERA",
+            "alamat": "Dusun Setia Usaha, RT. 004/RW.004 Desa Kubu Kec. Kubu - Kubu Raya (Kab.) - Kalimantan Barat",
+            "npwp": "07*2**2****04**0",
+            "harga_penawaran": "Rp. 1.738.453.061,67",
+            "harga_terkoreksi": "Rp. 1.738.453.061,67",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10033909000",
+      "nama_paket": "Belanja Modal Bangunan Kesehatan Rehabilitasi Gedung Bangunan Rumah Sakit Bangsal Rawat Inap Enggang",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "2,3 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Rp. 1.731.087.300,00",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "RUMAH SAKIT JIWA PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 2.340.100.000,00",
+        "hps_detail": "Rp. 2.340.100.000,00",
+        "pemenang": [
+          {
+            "nama": "CV. Mitra Utama Abadi",
+            "alamat": "Jl. Kesehatan RT 001 / RW 012 Kelurahan Kota Baru, Kecamatan Pontianak Selatan, Kel. Kotabaru, Kec. Pontianak Selatan, Kota Pontianak, Prop. Kalimantan Barat - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "08*1**0****01**0",
+            "harga_penawaran": "Rp. 1.731.087.300,00",
+            "harga_terkoreksi": "Rp. 1.731.087.300,00",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10031237000",
+      "nama_paket": "Belanja Modal Bangunan Kesehatan  Rehabilitasi Gedung Bangunan Rumah Sakit Bangsal Rawat Inap Banteng",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Tender Sudah Selesai",
+      "hps": "2,3 M",
+      "metode_kualifikasi": "Pascakualifikasi Satu File",
+      "jenis_pengadaan": "Tender",
+      "metode_evaluasi": "Harga Terendah Sistem Gugur",
+      "kategori": "Pekerjaan Konstruksi - TA 2025",
+      "jumlah_peserta": "5",
+      "nilai_kontrak": "Rp. 1.724.950.950,00",
+      "col_13": "0",
+      "col_14": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "RUMAH SAKIT JIWA PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 2.340.213.161,00",
+        "hps_detail": "Rp. 2.340.213.161,00",
+        "pemenang": [
+          {
+            "nama": "CV. Mitra Utama Abadi",
+            "alamat": "Jl. Kesehatan RT 001 / RW 012 Kelurahan Kota Baru, Kecamatan Pontianak Selatan, Kel. Kotabaru, Kec. Pontianak Selatan, Kota Pontianak, Prop. Kalimantan Barat - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "08*1**0****01**0",
+            "harga_penawaran": "Rp. 1.724.950.950,00",
+            "harga_terkoreksi": "Rp. 1.724.950.950,00",
+            "harga_negosiasi": "-"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "tahun": 2026,
+  "jenis": "non-tender",
+  "filter": "Paket Sudah Selesai",
+  "count": 4,
+  "data": [
+    {
+      "kode": "10774535000",
+      "nama_paket": "Renovasi Gedung Negara Wilayah : Kota Pontianak : Gudang Logistik",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Paket Sudah Selesai",
+      "hps": "87 Jt",
+      "metode_pengadaan": "Pengadaan Langsung",
+      "kategori": "Pekerjaan Konstruksi - TA 2026",
+      "col_7": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "jumlah_peserta": "1",
+      "col_10": "0",
+      "col_11": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS SOSIAL PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 87.000.000,00",
+        "hps_detail": "Rp. 87.000.000,00",
+        "pemenang": [
+          {
+            "nama": "risan emha borneo",
+            "alamat": "JlSei Raya Dalam Ko Mitra Utama 6 Blok D N068 Kubu Raya Kalimantan Barat - Kubu Raya (Kab.) - Kalimantan Barat",
+            "npwp": "00*2**3****01**0",
+            "harga_penawaran": "Rp. 86.909.242,43",
+            "harga_terkoreksi": "Rp. 86.909.242,43",
+            "harga_negosiasi": "Rp. 86.798.242,43"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10774029000",
+      "nama_paket": "Renovasi Gedung Negara Wilayah : Kota Pontianak : Pemeliharaan Kantor",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Paket Sudah Selesai",
+      "hps": "152 Jt",
+      "metode_pengadaan": "Pengadaan Langsung",
+      "kategori": "Pekerjaan Konstruksi - TA 2026",
+      "col_7": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "jumlah_peserta": "1",
+      "col_10": "0",
+      "col_11": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS SOSIAL PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 152.000.000,00",
+        "hps_detail": "Rp. 151.990.000,00",
+        "pemenang": [
+          {
+            "nama": "Akma Mustika",
+            "alamat": "Jl Tebu Gg Natuna no 9 - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "00*0**0****01**0",
+            "harga_penawaran": "Rp. 151.872.740,94",
+            "harga_terkoreksi": "Rp. 151.872.740,94",
+            "harga_negosiasi": "Rp. 151.761.740,94"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10774122000",
+      "nama_paket": "Renovasi Gedung Negara Wilayah : Kota Pontianak : Pagar",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Paket Sudah Selesai",
+      "hps": "64,4 Jt",
+      "metode_pengadaan": "Pengadaan Langsung",
+      "kategori": "Pekerjaan Konstruksi - TA 2026",
+      "col_7": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "jumlah_peserta": "1",
+      "col_10": "0",
+      "col_11": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "DINAS SOSIAL PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 64.440.000,00",
+        "hps_detail": "Rp. 64.430.000,00",
+        "pemenang": [
+          {
+            "nama": "risan emha borneo",
+            "alamat": "JlSei Raya Dalam Ko Mitra Utama 6 Blok D N068 Kubu Raya Kalimantan Barat - Kubu Raya (Kab.) - Kalimantan Barat",
+            "npwp": "00*2**3****01**0",
+            "harga_penawaran": "Rp. 64.331.986,57",
+            "harga_terkoreksi": "Rp. 64.331.986,57",
+            "harga_negosiasi": "Rp. 64.193.236,57"
+          }
+        ]
+      }
+    },
+    {
+      "kode": "10756590000",
+      "nama_paket": "Belanja Pemeliharaan Bangunan Gedung-Bangunan Gedung Tempat Kerja-Bangunan Gedung Kantor",
+      "instansi": "Provinsi Kalimantan Barat",
+      "tahapan": "Paket Sudah Selesai",
+      "hps": "302,5 Jt",
+      "metode_pengadaan": "Pengadaan Langsung",
+      "kategori": "Pekerjaan Konstruksi - TA 2026",
+      "col_7": "5",
+      "nilai_kontrak": "Nilai Kontrak belum dibuat",
+      "jumlah_peserta": "1",
+      "col_10": "0",
+      "col_11": "0",
+      "detail_pemenang": {
+        "satuan_kerja": "UPT KLINIK PRATAMA PROVINSI KALIMANTAN BARAT",
+        "pagu": "Rp. 302.528.000,00",
+        "hps_detail": "Rp. 302.528.000,00",
+        "pemenang": [
+          {
+            "nama": "CV PUTRA BORNEO",
+            "alamat": "JL TABRANI AHMAD GG BUDI MULIA RT 003 RW 027 - Pontianak (Kota) - Kalimantan Barat",
+            "npwp": "08*2**2****01**0",
+            "harga_penawaran": "Rp. 301.455.406,33",
+            "harga_terkoreksi": "Rp. 301.455.406,33",
+            "harga_negosiasi": "Rp. 301.344.406,33"
+          }
+        ]
+      }
+    }
+  ]
+}
